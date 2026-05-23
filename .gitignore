@@ -1,0 +1,20 @@
+# STS / Eclipse workspace files
+.metadata/
+.settings/
+.classpath
+.project
+.target
+
+# Maven
+target/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ (if used)
+.idea/
+*.iml
